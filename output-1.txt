@@ -1,0 +1,9 @@
+PS C:\Users\vamsi\Desktop\hashira> g++ -std=c++11 equation.cpp -o main
+PS C:\Users\vamsi\Desktop\hashira> .\main.exe
+Polynomial coefficients (from a0 to a2):
+a0 = 3.0000
+a1 = 0.0000
+a2 = 1.0000
+
+Secret (constant term c) = 3.0000
+PS C:\Users\vamsi\Desktop\hashira> 
